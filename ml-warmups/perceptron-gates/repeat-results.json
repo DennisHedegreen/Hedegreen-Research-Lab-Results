@@ -1,0 +1,57 @@
+{
+  "mode": "multi",
+  "config": {
+    "trials": 200,
+    "learning_rate": 0.2,
+    "max_epochs": 50,
+    "seed": 42,
+    "random_init": true,
+    "shuffle_each_epoch": true
+  },
+  "summary": [
+    {
+      "name": "AND",
+      "trials": 200,
+      "converged_trials": 200,
+      "convergence_rate": 1.0,
+      "best_accuracy_seen": 1.0,
+      "mean_final_accuracy": 1.0,
+      "mean_epochs_on_converged": 7.135,
+      "min_epochs_on_converged": 1,
+      "max_epochs_on_converged": 16
+    },
+    {
+      "name": "OR",
+      "trials": 200,
+      "converged_trials": 200,
+      "convergence_rate": 1.0,
+      "best_accuracy_seen": 1.0,
+      "mean_final_accuracy": 1.0,
+      "mean_epochs_on_converged": 5.71,
+      "min_epochs_on_converged": 1,
+      "max_epochs_on_converged": 13
+    },
+    {
+      "name": "NAND",
+      "trials": 200,
+      "converged_trials": 200,
+      "convergence_rate": 1.0,
+      "best_accuracy_seen": 1.0,
+      "mean_final_accuracy": 1.0,
+      "mean_epochs_on_converged": 7.595,
+      "min_epochs_on_converged": 1,
+      "max_epochs_on_converged": 17
+    },
+    {
+      "name": "XOR",
+      "trials": 200,
+      "converged_trials": 0,
+      "convergence_rate": 0.0,
+      "best_accuracy_seen": 0.75,
+      "mean_final_accuracy": 0.4913,
+      "mean_epochs_on_converged": null,
+      "min_epochs_on_converged": null,
+      "max_epochs_on_converged": null
+    }
+  ]
+}
